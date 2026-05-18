@@ -21,7 +21,6 @@ build/
 # Generated outputs
 outputs/
 *.json
-*.txt
 *.log
 
 # Input captures and provided private/material files
