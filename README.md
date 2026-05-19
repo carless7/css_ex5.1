@@ -10,6 +10,7 @@ The code is organized by exercise section. Each script computes the values neede
 CSS_EX5/
 ├── README.md
 ├── requirements.txt
+├── Exercise_5_1_Report.pdf
 ├── scripts/
 │   ├── 01_personal_handshake.py      # WPA2-Personal Q1-Q3
 │   ├── 02_personal_unicast.py        # WPA2-Personal Q4-Q6
